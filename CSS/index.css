@@ -8,7 +8,7 @@
 .banner .wrapper {
     position: relative;
     height: 500px;
-    background-color: pink;
+    /* background-color: pink; */
     overflow: hidden;
 }
 
