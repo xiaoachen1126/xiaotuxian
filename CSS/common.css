@@ -1,0 +1,272 @@
+/* 头尾各个页面相同的样式 */
+
+/* 版心 */
+.wrapper {
+    margin: 0 auto;
+    width: 1240px;
+}
+
+/* 快捷导航 */
+.shortcut {
+    height: 52px;
+    background-color: #333;
+}
+
+.shortcut .wrapper {
+    display: flex;
+    justify-content: flex-end;
+    height: 52px;
+    /* background-color: pink; */
+}
+
+.shortcut .wrapper ul {
+    display: flex;
+    line-height: 52px;
+}
+
+.shortcut li a {
+    padding: 0 15px;
+    border-right: 1px solid #999;
+    font-size: 14px;
+    color: #fff;
+}
+
+.shortcut li:last-child a {
+    border-right: none;
+}
+
+.shortcut li .iconfont {
+    margin-right: 4px;
+}
+
+.shortcut li .login {
+    color: #5eb69c;
+}
+
+.shortcut li a:hover {
+    color: #5eb69c;
+}
+
+/* 头部 */
+.header {
+    display: flex;
+    margin-top: 22px;
+    margin-bottom: 22px;
+    height: 88px;
+    /* background-color: pink; */
+}
+
+.logo  {
+    width: 200px;
+    height: 88px;
+    margin-right: 41px;
+}
+
+.logo a {
+    display: block;
+    width: 200px;
+    height: 88px;
+    background-image: url(../images/logo.png);
+    font-size: 0;
+}
+
+/* 导航 */
+.nav {
+    margin-top: 33px;
+}
+
+.nav ul {
+    display: flex;
+}
+
+.nav li {
+    margin-right: 48px;
+}
+
+.nav li a {
+    padding-bottom: 10px;
+    /* background-color: #fff; */
+}
+
+.nav li a:hover {
+    border-bottom: 2px solid #5eb69c;
+    color: #5eb69c;
+}
+
+/* 搜索 */
+.search {
+    display: flex;
+    margin-top: 33px;
+    margin-right: 45px;
+    width: 170px;
+    height: 34px;
+    border-bottom: 2px solid #F4F4F4;
+}
+
+.search .iconfont {
+    margin-right: 8px;
+    font-size: 18px;
+    color: #ccc;
+}
+
+.search input {
+    /* 浏览器优先生效 input 标签的默认宽度，所以 flex:1 不生效 */
+    /* 办法：重置 input 的默认宽度 width:0 */
+    flex: 1;
+    width: 0;
+}
+
+.search input::placeholder {
+    font-size: 16px;
+    color: #ccc;
+}
+
+/* 购物车 */
+.cart {
+    position: relative;
+    margin-top: 32px;
+}
+
+.cart .iconfont {
+    font-size: 24px;
+}
+
+.cart i {
+    position: absolute;
+    top: 1px;
+    /* right: 1px; */
+    left: 50%;
+    padding: 0 6px;
+    height: 15px;
+    background-color: #E26237;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #fffefe;
+    line-height: 15px;
+}
+
+/* 底部 */
+.footer {
+    height: 580px;
+    background-color: #f5f5f5;
+}
+
+/* 服务 */
+.service {
+    padding: 60px 0;
+    height: 178px;
+    border-bottom: 1px solid #E8E8E8;
+}
+
+.service ul {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.service li {
+    display: flex;
+    width: 190px;
+    height: 58px;
+    /* background-color: pink; */
+}
+
+.service li h5 {
+    width: 58px;
+    height: 58px;
+    margin-right: 20px;
+    background-image: url(../images/sprite.png);
+}
+
+.service li p {
+    line-height: 58px;
+    font-size: 28px;
+    color: #333;
+}
+
+.service li:nth-child(2) h5 {
+    background-position: 0 -58px;
+}
+
+.service li:nth-child(3) h5 {
+    background-position: 0 -116px;
+}
+
+.service li:last-child h5 {
+    background-position: 0 -174px;
+}
+
+/* 帮助中心 */
+.help {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+    height: 300px;
+    /* background-color: skyblue; */
+}
+
+/* left */
+.help .left {
+    display: flex;
+}
+
+.help .left dl {
+    margin-right: 84px;
+}
+
+.help .left dl:last-child {
+    margin-right: 0;
+}
+
+.help .left dt {
+    margin-bottom: 30px;
+    font-size: 18px;
+}
+
+.help .left dd {
+    margin-bottom: 11px;
+}
+
+.help .left a {
+    font-size: 16px;
+    color: #969696;
+}
+
+.help .left span {
+    color: #5eb69c;
+}
+
+/* right */
+.help .right ul {
+    display: flex;
+}
+
+.help .right li:first-child {
+    margin-right: 55px;
+}
+
+.help .right .pic {
+    width: 120px;
+    height: 120px;
+    margin-bottom: 10px;
+}
+
+.help .right p {
+    text-align: center;
+    font-size: 16px;
+    color: #969696;
+}
+
+/* 版权 */
+.copyright {
+    text-align: center;
+}
+
+.copyright p {
+    margin-bottom: 10px;
+    color: #a1a1a1;
+}
+
+.copyright a {
+    margin: 0 10px;
+    color: #a1a1a1;
+}
